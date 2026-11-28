@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T21:48Z",
+ "updated": "2026-11-28T20:43Z",
  "rivers": {
   "poudre": {
    "reports": [
@@ -403,7 +403,7 @@
    "reports": [
     {
      "src": "RMA",
-     "iso": "2026-11-13",
+     "iso": "2026-11-28",
      "url": "https://rockymtanglers.com/river-reports/rmnp-2/",
      "ok": true
     },
