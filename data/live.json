@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:12Z",
+ "updated": "2026-12-18T17:58Z",
  "rivers": {
   "poudre": {
    "reports": [
@@ -105,7 +105,7 @@
    "reports": [
     {
      "src": "RMA",
-     "iso": "2026-12-11",
+     "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/big-thompson-river/",
      "ok": true
     },
@@ -1014,7 +1014,7 @@
    "reports": [
     {
      "src": "RMA",
-     "iso": "2026-12-11",
+     "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/boulder-creek/",
      "ok": true
     },
