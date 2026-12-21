@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:36Z",
+ "updated": "2026-12-21T21:26Z",
  "rivers": {
   "poudre": {
    "reports": [
@@ -7,7 +7,7 @@
      "src": "RMA",
      "iso": "2026-12-11",
      "url": "https://rockymtanglers.com/river-reports/cache-la-poudre-river/",
-     "ok": false
+     "ok": true
     }
    ],
    "flies": {
@@ -107,7 +107,7 @@
      "src": "RMA",
      "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/big-thompson-river/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
@@ -405,7 +405,7 @@
      "src": "RMA",
      "iso": "2026-11-28",
      "url": "https://rockymtanglers.com/river-reports/rmnp-2/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
@@ -691,9 +691,9 @@
    "reports": [
     {
      "src": "RMA",
-     "iso": "2026-12-12",
+     "iso": "2026-12-20",
      "url": "https://rockymtanglers.com/river-reports/st-vrain-2/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
@@ -1016,7 +1016,7 @@
      "src": "RMA",
      "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/boulder-creek/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
@@ -1347,9 +1347,9 @@
    "reports": [
     {
      "src": "RMA",
-     "iso": "2026-12-11",
+     "iso": "2026-12-21",
      "url": "https://rockymtanglers.com/river-reports/south-boulder-creek/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
@@ -1637,7 +1637,7 @@
      "src": "RMA",
      "iso": "2026-11-13",
      "url": "https://rockymtanglers.com/river-reports/clear-creek/",
-     "ok": false
+     "ok": true
     }
    ],
    "flies": {
@@ -1805,9 +1805,9 @@
    "reports": [
     {
      "src": "RMA",
-     "iso": "2026-12-10",
+     "iso": "2026-12-21",
      "url": "https://rockymtanglers.com/river-reports/south-platte-river/",
-     "ok": false
+     "ok": true
     }
    ],
    "flies": {
