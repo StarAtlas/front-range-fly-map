@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:27Z",
+ "updated": "2026-12-24T19:22Z",
  "rivers": {
   "poudre": {
    "reports": [
@@ -7,7 +7,7 @@
      "src": "RMA",
      "iso": "2026-12-11",
      "url": "https://rockymtanglers.com/river-reports/cache-la-poudre-river/",
-     "ok": true
+     "ok": false
     }
    ],
    "flies": {
@@ -107,7 +107,7 @@
      "src": "RMA",
      "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/big-thompson-river/",
-     "ok": true
+     "ok": false
     },
     {
      "src": "FRA",
@@ -405,11 +405,11 @@
      "src": "RMA",
      "iso": "2026-11-28",
      "url": "https://rockymtanglers.com/river-reports/rmnp-2/",
-     "ok": true
+     "ok": false
     },
     {
      "src": "FRA",
-     "iso": "2026-12-16",
+     "iso": "2026-12-24",
      "url": "https://frontrangeanglers.com/pages/rocky-mountain-national-park",
      "ok": true
     }
@@ -683,7 +683,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "4.04 · 32.4 degrees · Clear · guide rating 1/5"
+     "text": "4.83 · 32.2 degrees · Clear · guide rating 1/5"
     }
    ]
   },
@@ -693,7 +693,7 @@
      "src": "RMA",
      "iso": "2026-12-20",
      "url": "https://rockymtanglers.com/river-reports/st-vrain-2/",
-     "ok": true
+     "ok": false
     },
     {
      "src": "FRA",
@@ -1016,7 +1016,7 @@
      "src": "RMA",
      "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/boulder-creek/",
-     "ok": true
+     "ok": false
     },
     {
      "src": "FRA",
@@ -1349,7 +1349,7 @@
      "src": "RMA",
      "iso": "2026-12-21",
      "url": "https://rockymtanglers.com/river-reports/south-boulder-creek/",
-     "ok": true
+     "ok": false
     },
     {
      "src": "FRA",
@@ -1637,7 +1637,7 @@
      "src": "RMA",
      "iso": "2026-11-13",
      "url": "https://rockymtanglers.com/river-reports/clear-creek/",
-     "ok": true
+     "ok": false
     }
    ],
    "flies": {
@@ -1807,7 +1807,7 @@
      "src": "RMA",
      "iso": "2026-12-21",
      "url": "https://rockymtanglers.com/river-reports/south-platte-river/",
-     "ok": true
+     "ok": false
     }
    ],
    "flies": {
@@ -2045,7 +2045,7 @@
    "reports": [
     {
      "src": "FRA",
-     "iso": "2026-12-16",
+     "iso": "2026-12-24",
      "url": "https://frontrangeanglers.com/pages/bear-creek",
      "ok": true
     }
@@ -2117,7 +2117,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "12.50 CFS (Flags: ice) · Lower 30's · Clear · guide rating 2/5"
+     "text": "9.19 CFS (Flags: ice) · Lower 30's · Clear · guide rating 2/5"
     }
    ]
   }
