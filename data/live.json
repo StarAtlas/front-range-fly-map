@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:22Z",
+ "updated": "2026-12-25T19:11Z",
  "rivers": {
   "poudre": {
    "reports": [
@@ -7,7 +7,7 @@
      "src": "RMA",
      "iso": "2026-12-11",
      "url": "https://rockymtanglers.com/river-reports/cache-la-poudre-river/",
-     "ok": false
+     "ok": true
     }
    ],
    "flies": {
@@ -107,11 +107,11 @@
      "src": "RMA",
      "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/big-thompson-river/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
-     "iso": "2026-12-16",
+     "iso": "2026-12-24",
      "url": "https://frontrangeanglers.com/pages/big-thompson-river",
      "ok": true
     }
@@ -395,7 +395,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "19.20 · Mid 30's · Light stain · guide rating 4/5"
+     "text": "14.60 · Mid 30's · Light stain · guide rating 4/5"
     }
    ]
   },
@@ -405,7 +405,7 @@
      "src": "RMA",
      "iso": "2026-11-28",
      "url": "https://rockymtanglers.com/river-reports/rmnp-2/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
@@ -693,11 +693,11 @@
      "src": "RMA",
      "iso": "2026-12-20",
      "url": "https://rockymtanglers.com/river-reports/st-vrain-2/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
-     "iso": "2026-12-16",
+     "iso": "2026-12-24",
      "url": "https://frontrangeanglers.com/pages/st-vrain-creek",
      "ok": true
     }
@@ -1006,7 +1006,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "4.44 CFS · Mid 30's (Lyons) · Crystal clear · guide rating 3/5"
+     "text": "2.44 CFS · Mid 30's (Lyons) · Crystal clear · guide rating 2/5"
     }
    ]
   },
@@ -1016,11 +1016,11 @@
      "src": "RMA",
      "iso": "2026-12-17",
      "url": "https://rockymtanglers.com/river-reports/boulder-creek/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
-     "iso": "2026-12-16",
+     "iso": "2026-12-24",
      "url": "https://frontrangeanglers.com/pages/boulder-creek",
      "ok": true
     }
@@ -1349,11 +1349,11 @@
      "src": "RMA",
      "iso": "2026-12-21",
      "url": "https://rockymtanglers.com/river-reports/south-boulder-creek/",
-     "ok": false
+     "ok": true
     },
     {
      "src": "FRA",
-     "iso": "2026-12-16",
+     "iso": "2026-12-24",
      "url": "https://frontrangeanglers.com/pages/south-boulder-creek",
      "ok": true
     }
@@ -1627,7 +1627,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "116 CFS · Low 40's · Near crystal clear · guide rating 4/5"
+     "text": "79 CFS · Upper 30's · Near crystal clear · guide rating 4/5"
     }
    ]
   },
@@ -1637,7 +1637,7 @@
      "src": "RMA",
      "iso": "2026-11-13",
      "url": "https://rockymtanglers.com/river-reports/clear-creek/",
-     "ok": false
+     "ok": true
     }
    ],
    "flies": {
@@ -1807,7 +1807,7 @@
      "src": "RMA",
      "iso": "2026-12-21",
      "url": "https://rockymtanglers.com/river-reports/south-platte-river/",
-     "ok": false
+     "ok": true
     }
    ],
    "flies": {
