@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:37Z",
+ "updated": "2026-12-30T23:33Z",
  "rivers": {
   "poudre": {
    "reports": [
@@ -111,7 +111,7 @@
     },
     {
      "src": "FRA",
-     "iso": "2026-12-24",
+     "iso": "2026-12-30",
      "url": "https://frontrangeanglers.com/pages/big-thompson-river",
      "ok": true
     }
@@ -395,7 +395,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "14.60 · Mid 30's · Light stain · guide rating 4/5"
+     "text": "8.43 · Mid 30's · Light stain · guide rating 4/5"
     }
    ]
   },
@@ -409,7 +409,7 @@
     },
     {
      "src": "FRA",
-     "iso": "2026-12-24",
+     "iso": "2026-12-30",
      "url": "https://frontrangeanglers.com/pages/rocky-mountain-national-park",
      "ok": true
     }
@@ -683,7 +683,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "4.83 · 32.2 degrees · Clear · guide rating 1/5"
+     "text": "2.19 · 32.2 degrees · Clear · guide rating 1/5"
     }
    ]
   },
@@ -697,7 +697,7 @@
     },
     {
      "src": "FRA",
-     "iso": "2026-12-24",
+     "iso": "2026-12-30",
      "url": "https://frontrangeanglers.com/pages/st-vrain-creek",
      "ok": true
     }
@@ -1006,7 +1006,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "2.44 CFS · Mid 30's (Lyons) · Crystal clear · guide rating 2/5"
+     "text": "2.01 CFS · Mid 30's (Lyons) · Crystal clear · guide rating 2/5"
     }
    ]
   },
@@ -1020,7 +1020,7 @@
     },
     {
      "src": "FRA",
-     "iso": "2026-12-24",
+     "iso": "2026-12-30",
      "url": "https://frontrangeanglers.com/pages/boulder-creek",
      "ok": true
     }
@@ -1339,7 +1339,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "30.40 (flags: ice) CFS - Near Orodell · Mid 30's · Crystal clear · guide rating 3/5"
+     "text": "(Guage offline) CFS - Near Orodell · Mid 30's · Crystal clear · guide rating 3/5"
     }
    ]
   },
@@ -1353,7 +1353,7 @@
     },
     {
      "src": "FRA",
-     "iso": "2026-12-24",
+     "iso": "2026-12-30",
      "url": "https://frontrangeanglers.com/pages/south-boulder-creek",
      "ok": true
     }
@@ -1627,7 +1627,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "79 CFS · Upper 30's · Near crystal clear · guide rating 4/5"
+     "text": "5.68 CFS · Upper 30's · Near crystal clear · guide rating 3/5"
     }
    ]
   },
@@ -2045,7 +2045,7 @@
    "reports": [
     {
      "src": "FRA",
-     "iso": "2026-12-24",
+     "iso": "2026-12-30",
      "url": "https://frontrangeanglers.com/pages/bear-creek",
      "ok": true
     }
@@ -2117,7 +2117,7 @@
    "gauge": [
     {
      "src": "FRA",
-     "text": "9.19 CFS (Flags: ice) · Lower 30's · Clear · guide rating 2/5"
+     "text": "8.45 CFS (Flags: ice) · Lower 30's · Clear · guide rating 2/5"
     }
    ]
   }
